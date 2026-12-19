@@ -13,5 +13,5 @@
 확인값 보는 법(PowerShell):
 
 ```powershell
-Get-FileHash .\Ddubiseo-4.5.4-setup.zip -Algorithm SHA256
+Get-FileHash .\Ddubiseo-setup.exe -Algorithm SHA256
 ```
