@@ -4,14 +4,16 @@
 
 윈도우용 설치 파일을 내려받는 곳입니다. 최신 버전은 오른쪽 **Releases**에서 받으세요.
 
+4.6.0부터는 압축 파일 `Ddubiseo-setup.zip`으로 올립니다. 압축을 풀면 설치 파일(예: `Ddubiseo-4.6.0-setup.exe`)이 나옵니다.
+
 ## 설치할 때 경고가 뜨는 경우
 
 이 설치 파일은 아직 코드 서명이 되어 있지 않습니다. 그래서 실행하면 윈도우가
-"Windows의 PC 보호" 경고를 띄울 수 있습니다. 받은 파일의 확인값(SHA-256)이
+"Windows의 PC 보호" 경고를 띄울 수 있습니다. 압축을 푼 설치 파일의 확인값(SHA-256)이
 릴리스에 적힌 값과 같은지 확인한 뒤, **추가 정보 → 실행**을 눌러 설치하세요.
 
 확인값 보는 법(PowerShell):
 
 ```powershell
-Get-FileHash .\Ddubiseo-setup.exe -Algorithm SHA256
+Get-FileHash .\Ddubiseo-4.6.0-setup.exe -Algorithm SHA256
 ```
