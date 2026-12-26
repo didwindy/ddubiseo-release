@@ -12,8 +12,8 @@
 "Windows의 PC 보호" 경고를 띄울 수 있습니다. 압축을 푼 설치 파일의 확인값(SHA-256)이
 릴리스에 적힌 값과 같은지 확인한 뒤, **추가 정보 → 실행**을 눌러 설치하세요.
 
-확인값 보는 법(PowerShell):
+확인값 보는 법(PowerShell — 압축을 푼 폴더에서. `*` 자리는 버전 번호와 상관없이 맞습니다):
 
 ```powershell
-Get-FileHash .\Ddubiseo-4.6.0-setup.exe -Algorithm SHA256
+Get-FileHash .\Ddubiseo-*-setup.exe -Algorithm SHA256
 ```
